@@ -3,8 +3,8 @@
   "location": "austin",
   "methodologyVersion": "v1",
   "status": "live",
-  "lastAttemptAt": "2026-11-29T17:47:50.832Z",
-  "lastSuccessAt": "2026-11-29T17:47:50.832Z",
+  "lastAttemptAt": "2026-11-30T22:31:02.056Z",
+  "lastSuccessAt": "2026-11-30T22:31:02.056Z",
   "lastError": null,
   "source": {
     "name": "National Weather Service API",
@@ -1082,6 +1082,15 @@
         "forecastHighF": 65,
         "forecastLowF": 39,
         "activeAlert": "Wind Advisory issued November 29 at 9:27AM CST until November 29 at 2:00PM CST by NWS Austin/San Antonio TX"
+      }
+    },
+    {
+      "observedAt": "2026-11-30T22:00:00.000Z",
+      "ingestedAt": "2026-11-30T22:31:02.386Z",
+      "key": "2026-11-30T16:00:00-06:00",
+      "value": {
+        "forecastHighF": 64,
+        "forecastLowF": 43
       }
     }
   ]

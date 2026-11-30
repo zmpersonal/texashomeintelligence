@@ -3,8 +3,8 @@
   "location": "austin",
   "methodologyVersion": "v1",
   "status": "live",
-  "lastAttemptAt": "2026-11-29T17:48:03.427Z",
-  "lastSuccessAt": "2026-11-29T17:48:03.427Z",
+  "lastAttemptAt": "2026-11-30T22:31:26.616Z",
+  "lastSuccessAt": "2026-11-30T22:31:26.616Z",
   "lastError": null,
   "source": {
     "name": "Austin Resource Recovery",
@@ -12,8 +12,8 @@
   },
   "observations": [
     {
-      "observedAt": "2026-11-29T17:48:12.129Z",
-      "ingestedAt": "2026-11-29T17:48:12.129Z",
+      "observedAt": "2026-11-30T22:31:41.184Z",
+      "ingestedAt": "2026-11-30T22:31:41.184Z",
       "key": "arr-8340739e",
       "value": {
         "rowCount": 178060,
