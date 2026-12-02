@@ -2,10 +2,10 @@
   "datasetId": "municipal-permits",
   "location": "san-antonio",
   "methodologyVersion": "v1",
-  "status": "live",
-  "lastAttemptAt": "2026-11-30T22:30:35.012Z",
+  "status": "stale",
+  "lastAttemptAt": "2026-12-02T06:53:04.120Z",
   "lastSuccessAt": "2026-11-30T22:30:35.012Z",
-  "lastError": null,
+  "lastError": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
   "source": {
     "name": "City of San Antonio Permits Open Data",
     "url": "https://data.sanantonio.gov/"

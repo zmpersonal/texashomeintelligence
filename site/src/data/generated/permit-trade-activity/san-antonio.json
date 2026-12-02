@@ -2,10 +2,10 @@
   "datasetId": "permit-trade-activity",
   "location": "san-antonio",
   "methodologyVersion": "v1",
-  "status": "live",
-  "lastAttemptAt": "2026-11-30T22:31:22.901Z",
+  "status": "stale",
+  "lastAttemptAt": "2026-12-02T06:53:43.969Z",
   "lastSuccessAt": "2026-11-30T22:31:22.901Z",
-  "lastError": null,
+  "lastError": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
   "source": {
     "name": "City of San Antonio Permits Open Data",
     "url": "https://data.sanantonio.gov/"
