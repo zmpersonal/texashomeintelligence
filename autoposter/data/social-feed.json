@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T11:31:56+00:00",
+  "generated_at": "2026-12-04T17:56:54+00:00",
   "coverage": [
     "austin_metro",
     "san_antonio_metro",
@@ -14,12 +14,9 @@
         "drought_stage": {
           "value": 1.0,
           "source": "U.S. Drought Monitor",
-          "as_of": "2026-11-24",
-          "vs_baseline": -1.3182,
-          "wow": -1.0,
-          "crossed": [
-            "fell back out of Severe Drought (D2)"
-          ]
+          "as_of": "2026-12-01",
+          "vs_baseline": -1.2985,
+          "wow": 0.0
         },
         "cooling_degree_days": {
           "value": 291.0,
@@ -32,7 +29,7 @@
           "value": 1411.0,
           "source": "City of Austin Issued Construction Permits (Socrata)",
           "as_of": "2026-11-01",
-          "vs_baseline": 54.5714,
+          "vs_baseline": 54.6429,
           "mom": -114.0
         },
         "permit_activity_energy_storage": {
@@ -48,15 +45,15 @@
           "value": 790.0,
           "source": "City of Austin Issued Construction Permits (Socrata)",
           "as_of": "2026-11-01",
-          "vs_baseline": -115.2143,
+          "vs_baseline": -115.1429,
           "mom": -98.0
         },
         "permit_activity_plumbing": {
           "value": 1215.0,
           "source": "City of Austin Issued Construction Permits (Socrata)",
           "as_of": "2026-11-01",
-          "vs_baseline": -19.5,
-          "mom": -24.0
+          "vs_baseline": -19.2857,
+          "mom": -22.0
         },
         "permit_activity_roofing": {
           "value": 159.0,
@@ -81,8 +78,8 @@
         "drought_stage": {
           "value": 1.0,
           "source": "U.S. Drought Monitor",
-          "as_of": "2026-11-24",
-          "vs_baseline": -1.5455,
+          "as_of": "2026-12-01",
+          "vs_baseline": -1.5224,
           "wow": 0.0
         },
         "cooling_degree_days": {
@@ -160,19 +157,6 @@
   "stories": [
     {
       "rank": 1,
-      "area_id": "austin_metro",
-      "county": "Travis",
-      "metric": "drought_stage",
-      "angle": "warning",
-      "surprise_score": 0.825,
-      "why": "fell back out of Severe Drought (D2); a large move against its own history; at a level well outside this area's own range",
-      "figure": "fell back out of Severe Drought (D2) — now D1",
-      "source": "U.S. Drought Monitor",
-      "as_of": "2026-11-24",
-      "suppressed": false
-    },
-    {
-      "rank": 2,
       "area_id": "san_antonio_metro",
       "metric": "permit_activity_foundation",
       "angle": "reveal",
@@ -184,7 +168,7 @@
       "suppressed": false
     },
     {
-      "rank": 3,
+      "rank": 2,
       "area_id": "san_antonio_metro",
       "metric": "permit_activity_trees",
       "angle": "reveal",
@@ -196,7 +180,7 @@
       "suppressed": false
     },
     {
-      "rank": 4,
+      "rank": 3,
       "area_id": "san_antonio_metro",
       "metric": "permit_activity_hvac",
       "angle": "reveal",
@@ -208,7 +192,7 @@
       "suppressed": false
     },
     {
-      "rank": 5,
+      "rank": 4,
       "area_id": "austin_metro",
       "metric": "permit_activity_electrical",
       "angle": "reveal",
@@ -220,7 +204,7 @@
       "suppressed": false
     },
     {
-      "rank": 6,
+      "rank": 5,
       "area_id": "austin_metro",
       "metric": "permit_activity_hvac",
       "angle": "reveal",
@@ -232,7 +216,7 @@
       "suppressed": false
     },
     {
-      "rank": 7,
+      "rank": 6,
       "area_id": "austin_metro",
       "metric": "permit_activity_solar",
       "angle": "reveal",
@@ -244,7 +228,7 @@
       "suppressed": false
     },
     {
-      "rank": 8,
+      "rank": 7,
       "area_id": "san_antonio_metro",
       "metric": "permit_activity_electrical",
       "angle": "reveal",
@@ -256,7 +240,7 @@
       "suppressed": false
     },
     {
-      "rank": 9,
+      "rank": 8,
       "area_id": "san_antonio_metro",
       "metric": "permit_activity_solar",
       "angle": "reveal",
@@ -268,7 +252,7 @@
       "suppressed": false
     },
     {
-      "rank": 10,
+      "rank": 9,
       "area_id": "san_antonio_metro",
       "metric": "permit_activity_plumbing",
       "angle": "reveal",
@@ -280,7 +264,7 @@
       "suppressed": false
     },
     {
-      "rank": 11,
+      "rank": 10,
       "area_id": "austin_metro",
       "metric": "permit_activity_roofing",
       "angle": "reveal",
@@ -292,7 +276,7 @@
       "suppressed": false
     },
     {
-      "rank": 12,
+      "rank": 11,
       "area_id": "san_antonio_metro",
       "metric": "permit_activity_roofing",
       "angle": "reveal",
@@ -304,11 +288,11 @@
       "suppressed": false
     },
     {
-      "rank": 13,
+      "rank": 12,
       "area_id": "austin_metro",
       "metric": "permit_activity_plumbing",
       "angle": "reveal",
-      "surprise_score": 0.117,
+      "surprise_score": 0.115,
       "why": "a modest move against its own history",
       "figure": "1,215 plumbing permits in 2026-11, -2% month over month",
       "source": "City of Austin Issued Construction Permits (Socrata)",
