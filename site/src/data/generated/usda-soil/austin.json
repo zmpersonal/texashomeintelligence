@@ -2,10 +2,10 @@
   "datasetId": "usda-soil",
   "location": "austin",
   "methodologyVersion": "v1",
-  "status": "live",
-  "lastAttemptAt": "2026-12-04T17:55:57.630Z",
+  "status": "stale",
+  "lastAttemptAt": "2026-12-05T17:57:14.045Z",
   "lastSuccessAt": "2026-12-04T17:55:57.630Z",
-  "lastError": null,
+  "lastError": "fetch failed",
   "source": {
     "name": "USDA Soil Data Access",
     "url": "https://sdmdataaccess.nrcs.usda.gov"
