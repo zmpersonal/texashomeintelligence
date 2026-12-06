@@ -3,8 +3,8 @@
   "location": "san-antonio",
   "methodologyVersion": "v1",
   "status": "live",
-  "lastAttemptAt": "2026-12-05T17:57:39.316Z",
-  "lastSuccessAt": "2026-12-05T17:57:39.316Z",
+  "lastAttemptAt": "2026-12-06T17:51:53.788Z",
+  "lastSuccessAt": "2026-12-06T17:51:53.788Z",
   "lastError": null,
   "source": {
     "name": "City of San Antonio Permits Open Data",
@@ -1649,13 +1649,13 @@
     },
     {
       "observedAt": "2025-11-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/all-trades/2025-11",
       "value": {
         "category": null,
         "scope": "all-trades",
         "month": "2025-11",
-        "permitCount": 3670,
+        "permitCount": 3668,
         "mappingVersion": "trades-v3",
         "mechanisms": [],
         "sourceValues": []
@@ -1663,12 +1663,12 @@
     },
     {
       "observedAt": "2025-11-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/electrical/2025-11",
       "value": {
         "category": "electrical",
         "month": "2025-11",
-        "permitCount": 724,
+        "permitCount": 725,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -1684,7 +1684,7 @@
           },
           {
             "value": "Electrical TML Permit",
-            "count": 38
+            "count": 39
           },
           {
             "value": "Electrical Reconnect Permit",
@@ -1703,7 +1703,7 @@
     },
     {
       "observedAt": "2025-11-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/foundation/2025-11",
       "value": {
         "category": "foundation",
@@ -1723,7 +1723,7 @@
     },
     {
       "observedAt": "2025-11-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/hvac/2025-11",
       "value": {
         "category": "hvac",
@@ -1751,12 +1751,12 @@
     },
     {
       "observedAt": "2025-11-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/plumbing/2025-11",
       "value": {
         "category": "plumbing",
         "month": "2025-11",
-        "permitCount": 1720,
+        "permitCount": 1718,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -1764,7 +1764,7 @@
         "sourceValues": [
           {
             "value": "Plumbing General Permit",
-            "count": 723
+            "count": 721
           },
           {
             "value": "Plumbing Irrigation Permit",
@@ -1799,7 +1799,7 @@
     },
     {
       "observedAt": "2025-11-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/roofing/2025-11",
       "value": {
         "category": "roofing",
@@ -1819,7 +1819,7 @@
     },
     {
       "observedAt": "2025-11-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/solar/2025-11",
       "value": {
         "category": "solar",
@@ -1839,7 +1839,7 @@
     },
     {
       "observedAt": "2025-11-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/trees/2025-11",
       "value": {
         "category": "trees",
@@ -2255,13 +2255,13 @@
     },
     {
       "observedAt": "2025-12-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/all-trades/2025-12",
       "value": {
         "category": null,
         "scope": "all-trades",
         "month": "2025-12",
-        "permitCount": 3380,
+        "permitCount": 3378,
         "mappingVersion": "trades-v3",
         "mechanisms": [],
         "sourceValues": []
@@ -2269,7 +2269,7 @@
     },
     {
       "observedAt": "2025-12-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/electrical/2025-12",
       "value": {
         "category": "electrical",
@@ -2305,7 +2305,7 @@
     },
     {
       "observedAt": "2025-12-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/foundation/2025-12",
       "value": {
         "category": "foundation",
@@ -2325,7 +2325,7 @@
     },
     {
       "observedAt": "2025-12-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/hvac/2025-12",
       "value": {
         "category": "hvac",
@@ -2353,12 +2353,12 @@
     },
     {
       "observedAt": "2025-12-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/plumbing/2025-12",
       "value": {
         "category": "plumbing",
         "month": "2025-12",
-        "permitCount": 1575,
+        "permitCount": 1573,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -2366,7 +2366,7 @@
         "sourceValues": [
           {
             "value": "Plumbing General Permit",
-            "count": 688
+            "count": 686
           },
           {
             "value": "Plumbing Irrigation Permit",
@@ -2401,7 +2401,7 @@
     },
     {
       "observedAt": "2025-12-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/roofing/2025-12",
       "value": {
         "category": "roofing",
@@ -2421,7 +2421,7 @@
     },
     {
       "observedAt": "2025-12-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/solar/2025-12",
       "value": {
         "category": "solar",
@@ -2441,7 +2441,7 @@
     },
     {
       "observedAt": "2025-12-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/trees/2025-12",
       "value": {
         "category": "trees",
@@ -2865,13 +2865,13 @@
     },
     {
       "observedAt": "2026-01-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/all-trades/2026-01",
       "value": {
         "category": null,
         "scope": "all-trades",
         "month": "2026-01",
-        "permitCount": 3746,
+        "permitCount": 3740,
         "mappingVersion": "trades-v3",
         "mechanisms": [],
         "sourceValues": []
@@ -2879,12 +2879,12 @@
     },
     {
       "observedAt": "2026-01-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/electrical/2026-01",
       "value": {
         "category": "electrical",
         "month": "2026-01",
-        "permitCount": 761,
+        "permitCount": 760,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -2892,7 +2892,7 @@
         "sourceValues": [
           {
             "value": "Electrical General Permit",
-            "count": 664
+            "count": 663
           },
           {
             "value": "Electrical TOPS Permit",
@@ -2915,12 +2915,12 @@
     },
     {
       "observedAt": "2026-01-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/foundation/2026-01",
       "value": {
         "category": "foundation",
         "month": "2026-01",
-        "permitCount": 251,
+        "permitCount": 249,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -2928,7 +2928,7 @@
         "sourceValues": [
           {
             "value": "Foundation Repair Permit",
-            "count": 250
+            "count": 248
           },
           {
             "value": "Comm Foundation Permit",
@@ -2939,12 +2939,12 @@
     },
     {
       "observedAt": "2026-01-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/hvac/2026-01",
       "value": {
         "category": "hvac",
         "month": "2026-01",
-        "permitCount": 727,
+        "permitCount": 726,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -2952,7 +2952,7 @@
         "sourceValues": [
           {
             "value": "Mechanical Permit",
-            "count": 672
+            "count": 671
           },
           {
             "value": "LSR Mechanical Permit",
@@ -2967,12 +2967,12 @@
     },
     {
       "observedAt": "2026-01-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/plumbing/2026-01",
       "value": {
         "category": "plumbing",
         "month": "2026-01",
-        "permitCount": 1812,
+        "permitCount": 1810,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -2980,7 +2980,7 @@
         "sourceValues": [
           {
             "value": "Plumbing General Permit",
-            "count": 828
+            "count": 826
           },
           {
             "value": "Plumbing Irrigation Permit",
@@ -3015,7 +3015,7 @@
     },
     {
       "observedAt": "2026-01-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/roofing/2026-01",
       "value": {
         "category": "roofing",
@@ -3035,7 +3035,7 @@
     },
     {
       "observedAt": "2026-01-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/solar/2026-01",
       "value": {
         "category": "solar",
@@ -3055,7 +3055,7 @@
     },
     {
       "observedAt": "2026-01-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/trees/2026-01",
       "value": {
         "category": "trees",
@@ -3487,13 +3487,13 @@
     },
     {
       "observedAt": "2026-02-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/all-trades/2026-02",
       "value": {
         "category": null,
         "scope": "all-trades",
         "month": "2026-02",
-        "permitCount": 3821,
+        "permitCount": 3817,
         "mappingVersion": "trades-v3",
         "mechanisms": [],
         "sourceValues": []
@@ -3501,12 +3501,12 @@
     },
     {
       "observedAt": "2026-02-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/electrical/2026-02",
       "value": {
         "category": "electrical",
         "month": "2026-02",
-        "permitCount": 799,
+        "permitCount": 796,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -3514,7 +3514,7 @@
         "sourceValues": [
           {
             "value": "Electrical General Permit",
-            "count": 692
+            "count": 689
           },
           {
             "value": "Electrical TOPS Permit",
@@ -3541,7 +3541,7 @@
     },
     {
       "observedAt": "2026-02-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/foundation/2026-02",
       "value": {
         "category": "foundation",
@@ -3565,7 +3565,7 @@
     },
     {
       "observedAt": "2026-02-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/hvac/2026-02",
       "value": {
         "category": "hvac",
@@ -3593,12 +3593,12 @@
     },
     {
       "observedAt": "2026-02-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/plumbing/2026-02",
       "value": {
         "category": "plumbing",
         "month": "2026-02",
-        "permitCount": 1787,
+        "permitCount": 1786,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -3606,7 +3606,7 @@
         "sourceValues": [
           {
             "value": "Plumbing General Permit",
-            "count": 786
+            "count": 785
           },
           {
             "value": "Plumbing Irrigation Permit",
@@ -3641,7 +3641,7 @@
     },
     {
       "observedAt": "2026-02-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/roofing/2026-02",
       "value": {
         "category": "roofing",
@@ -3661,7 +3661,7 @@
     },
     {
       "observedAt": "2026-02-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/solar/2026-02",
       "value": {
         "category": "solar",
@@ -3681,7 +3681,7 @@
     },
     {
       "observedAt": "2026-02-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/trees/2026-02",
       "value": {
         "category": "trees",
@@ -4113,13 +4113,13 @@
     },
     {
       "observedAt": "2026-03-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/all-trades/2026-03",
       "value": {
         "category": null,
         "scope": "all-trades",
         "month": "2026-03",
-        "permitCount": 4676,
+        "permitCount": 4673,
         "mappingVersion": "trades-v3",
         "mechanisms": [],
         "sourceValues": []
@@ -4127,12 +4127,12 @@
     },
     {
       "observedAt": "2026-03-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/electrical/2026-03",
       "value": {
         "category": "electrical",
         "month": "2026-03",
-        "permitCount": 921,
+        "permitCount": 919,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -4140,7 +4140,7 @@
         "sourceValues": [
           {
             "value": "Electrical General Permit",
-            "count": 804
+            "count": 803
           },
           {
             "value": "Electrical TOPS Permit",
@@ -4148,7 +4148,7 @@
           },
           {
             "value": "Electrical TML Permit",
-            "count": 44
+            "count": 45
           },
           {
             "value": "Electrical Reconnect Permit",
@@ -4156,7 +4156,7 @@
           },
           {
             "value": "Electrical Completion Permit",
-            "count": 14
+            "count": 13
           },
           {
             "value": "LSR Electrical Permit",
@@ -4167,7 +4167,7 @@
     },
     {
       "observedAt": "2026-03-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/foundation/2026-03",
       "value": {
         "category": "foundation",
@@ -4191,7 +4191,7 @@
     },
     {
       "observedAt": "2026-03-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/hvac/2026-03",
       "value": {
         "category": "hvac",
@@ -4219,12 +4219,12 @@
     },
     {
       "observedAt": "2026-03-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/plumbing/2026-03",
       "value": {
         "category": "plumbing",
         "month": "2026-03",
-        "permitCount": 2028,
+        "permitCount": 2027,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -4240,7 +4240,7 @@
           },
           {
             "value": "Plumbing Sewer Permit",
-            "count": 249
+            "count": 248
           },
           {
             "value": "LSR Plumbing Permit",
@@ -4267,7 +4267,7 @@
     },
     {
       "observedAt": "2026-03-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/roofing/2026-03",
       "value": {
         "category": "roofing",
@@ -4287,7 +4287,7 @@
     },
     {
       "observedAt": "2026-03-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/solar/2026-03",
       "value": {
         "category": "solar",
@@ -4307,7 +4307,7 @@
     },
     {
       "observedAt": "2026-03-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/trees/2026-03",
       "value": {
         "category": "trees",
@@ -4731,13 +4731,13 @@
     },
     {
       "observedAt": "2026-04-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/all-trades/2026-04",
       "value": {
         "category": null,
         "scope": "all-trades",
         "month": "2026-04",
-        "permitCount": 4360,
+        "permitCount": 4358,
         "mappingVersion": "trades-v3",
         "mechanisms": [],
         "sourceValues": []
@@ -4745,7 +4745,7 @@
     },
     {
       "observedAt": "2026-04-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/electrical/2026-04",
       "value": {
         "category": "electrical",
@@ -4762,7 +4762,7 @@
           },
           {
             "value": "Electrical TOPS Permit",
-            "count": 97
+            "count": 98
           },
           {
             "value": "Electrical TML Permit",
@@ -4781,7 +4781,7 @@
     },
     {
       "observedAt": "2026-04-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/foundation/2026-04",
       "value": {
         "category": "foundation",
@@ -4805,7 +4805,7 @@
     },
     {
       "observedAt": "2026-04-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/hvac/2026-04",
       "value": {
         "category": "hvac",
@@ -4833,12 +4833,12 @@
     },
     {
       "observedAt": "2026-04-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/plumbing/2026-04",
       "value": {
         "category": "plumbing",
         "month": "2026-04",
-        "permitCount": 1946,
+        "permitCount": 1945,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -4846,11 +4846,11 @@
         "sourceValues": [
           {
             "value": "Plumbing General Permit",
-            "count": 780
+            "count": 779
           },
           {
             "value": "Plumbing Irrigation Permit",
-            "count": 650
+            "count": 651
           },
           {
             "value": "Plumbing Gas Permit",
@@ -4862,7 +4862,7 @@
           },
           {
             "value": "Plumbing Sewer Permit",
-            "count": 179
+            "count": 180
           },
           {
             "value": "Plumbing Backflow Permit",
@@ -4881,7 +4881,7 @@
     },
     {
       "observedAt": "2026-04-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/roofing/2026-04",
       "value": {
         "category": "roofing",
@@ -4901,7 +4901,7 @@
     },
     {
       "observedAt": "2026-04-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/solar/2026-04",
       "value": {
         "category": "solar",
@@ -4921,7 +4921,7 @@
     },
     {
       "observedAt": "2026-04-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/trees/2026-04",
       "value": {
         "category": "trees",
@@ -5353,13 +5353,13 @@
     },
     {
       "observedAt": "2026-05-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/all-trades/2026-05",
       "value": {
         "category": null,
         "scope": "all-trades",
         "month": "2026-05",
-        "permitCount": 4311,
+        "permitCount": 4308,
         "mappingVersion": "trades-v3",
         "mechanisms": [],
         "sourceValues": []
@@ -5367,7 +5367,7 @@
     },
     {
       "observedAt": "2026-05-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/electrical/2026-05",
       "value": {
         "category": "electrical",
@@ -5407,12 +5407,12 @@
     },
     {
       "observedAt": "2026-05-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/foundation/2026-05",
       "value": {
         "category": "foundation",
         "month": "2026-05",
-        "permitCount": 255,
+        "permitCount": 254,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -5420,7 +5420,7 @@
         "sourceValues": [
           {
             "value": "Foundation Repair Permit",
-            "count": 253
+            "count": 252
           },
           {
             "value": "Comm Foundation Permit",
@@ -5431,7 +5431,7 @@
     },
     {
       "observedAt": "2026-05-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/hvac/2026-05",
       "value": {
         "category": "hvac",
@@ -5459,12 +5459,12 @@
     },
     {
       "observedAt": "2026-05-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/plumbing/2026-05",
       "value": {
         "category": "plumbing",
         "month": "2026-05",
-        "permitCount": 1889,
+        "permitCount": 1887,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -5472,7 +5472,7 @@
         "sourceValues": [
           {
             "value": "Plumbing General Permit",
-            "count": 720
+            "count": 718
           },
           {
             "value": "Plumbing Irrigation Permit",
@@ -5507,7 +5507,7 @@
     },
     {
       "observedAt": "2026-05-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/roofing/2026-05",
       "value": {
         "category": "roofing",
@@ -5527,7 +5527,7 @@
     },
     {
       "observedAt": "2026-05-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/solar/2026-05",
       "value": {
         "category": "solar",
@@ -5547,7 +5547,7 @@
     },
     {
       "observedAt": "2026-05-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/trees/2026-05",
       "value": {
         "category": "trees",
@@ -5979,13 +5979,13 @@
     },
     {
       "observedAt": "2026-06-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/all-trades/2026-06",
       "value": {
         "category": null,
         "scope": "all-trades",
         "month": "2026-06",
-        "permitCount": 4677,
+        "permitCount": 4673,
         "mappingVersion": "trades-v3",
         "mechanisms": [],
         "sourceValues": []
@@ -5993,12 +5993,12 @@
     },
     {
       "observedAt": "2026-06-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/electrical/2026-06",
       "value": {
         "category": "electrical",
         "month": "2026-06",
-        "permitCount": 726,
+        "permitCount": 724,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -6006,7 +6006,7 @@
         "sourceValues": [
           {
             "value": "Electrical General Permit",
-            "count": 633
+            "count": 631
           },
           {
             "value": "Electrical TOPS Permit",
@@ -6033,12 +6033,12 @@
     },
     {
       "observedAt": "2026-06-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/foundation/2026-06",
       "value": {
         "category": "foundation",
         "month": "2026-06",
-        "permitCount": 250,
+        "permitCount": 249,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -6046,7 +6046,7 @@
         "sourceValues": [
           {
             "value": "Foundation Repair Permit",
-            "count": 247
+            "count": 246
           },
           {
             "value": "Comm Foundation Permit",
@@ -6057,12 +6057,12 @@
     },
     {
       "observedAt": "2026-06-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/hvac/2026-06",
       "value": {
         "category": "hvac",
         "month": "2026-06",
-        "permitCount": 1192,
+        "permitCount": 1190,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -6070,7 +6070,7 @@
         "sourceValues": [
           {
             "value": "Mechanical Permit",
-            "count": 1085
+            "count": 1083
           },
           {
             "value": "LSR Mechanical Permit",
@@ -6085,12 +6085,12 @@
     },
     {
       "observedAt": "2026-06-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/plumbing/2026-06",
       "value": {
         "category": "plumbing",
         "month": "2026-06",
-        "permitCount": 1940,
+        "permitCount": 1939,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -6098,7 +6098,7 @@
         "sourceValues": [
           {
             "value": "Plumbing General Permit",
-            "count": 772
+            "count": 771
           },
           {
             "value": "Plumbing Irrigation Permit",
@@ -6110,11 +6110,11 @@
           },
           {
             "value": "Plumbing Sewer Permit",
-            "count": 212
+            "count": 211
           },
           {
             "value": "Plumbing Gas Permit",
-            "count": 189
+            "count": 188
           },
           {
             "value": "Plumbing Backflow Permit",
@@ -6133,7 +6133,7 @@
     },
     {
       "observedAt": "2026-06-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/roofing/2026-06",
       "value": {
         "category": "roofing",
@@ -6153,7 +6153,7 @@
     },
     {
       "observedAt": "2026-06-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/solar/2026-06",
       "value": {
         "category": "solar",
@@ -6173,7 +6173,7 @@
     },
     {
       "observedAt": "2026-06-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/trees/2026-06",
       "value": {
         "category": "trees",
@@ -6589,13 +6589,13 @@
     },
     {
       "observedAt": "2026-07-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/all-trades/2026-07",
       "value": {
         "category": null,
         "scope": "all-trades",
         "month": "2026-07",
-        "permitCount": 5057,
+        "permitCount": 5054,
         "mappingVersion": "trades-v3",
         "mechanisms": [],
         "sourceValues": []
@@ -6603,12 +6603,12 @@
     },
     {
       "observedAt": "2026-07-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/electrical/2026-07",
       "value": {
         "category": "electrical",
         "month": "2026-07",
-        "permitCount": 902,
+        "permitCount": 901,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -6616,11 +6616,11 @@
         "sourceValues": [
           {
             "value": "Electrical General Permit",
-            "count": 795
+            "count": 794
           },
           {
             "value": "Electrical TOPS Permit",
-            "count": 82
+            "count": 83
           },
           {
             "value": "Electrical TML Permit",
@@ -6639,12 +6639,12 @@
     },
     {
       "observedAt": "2026-07-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/foundation/2026-07",
       "value": {
         "category": "foundation",
         "month": "2026-07",
-        "permitCount": 291,
+        "permitCount": 290,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -6652,14 +6652,14 @@
         "sourceValues": [
           {
             "value": "Foundation Repair Permit",
-            "count": 291
+            "count": 290
           }
         ]
       }
     },
     {
       "observedAt": "2026-07-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/hvac/2026-07",
       "value": {
         "category": "hvac",
@@ -6687,12 +6687,12 @@
     },
     {
       "observedAt": "2026-07-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/plumbing/2026-07",
       "value": {
         "category": "plumbing",
         "month": "2026-07",
-        "permitCount": 2097,
+        "permitCount": 2096,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -6708,7 +6708,7 @@
           },
           {
             "value": "Plumbing Gas Permit",
-            "count": 232
+            "count": 231
           },
           {
             "value": "LSR Plumbing Permit",
@@ -6735,7 +6735,7 @@
     },
     {
       "observedAt": "2026-07-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/roofing/2026-07",
       "value": {
         "category": "roofing",
@@ -6755,7 +6755,7 @@
     },
     {
       "observedAt": "2026-07-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/solar/2026-07",
       "value": {
         "category": "solar",
@@ -6775,7 +6775,7 @@
     },
     {
       "observedAt": "2026-07-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/trees/2026-07",
       "value": {
         "category": "trees",
@@ -7207,13 +7207,13 @@
     },
     {
       "observedAt": "2026-08-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/all-trades/2026-08",
       "value": {
         "category": null,
         "scope": "all-trades",
         "month": "2026-08",
-        "permitCount": 4854,
+        "permitCount": 4851,
         "mappingVersion": "trades-v3",
         "mechanisms": [],
         "sourceValues": []
@@ -7221,12 +7221,12 @@
     },
     {
       "observedAt": "2026-08-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/electrical/2026-08",
       "value": {
         "category": "electrical",
         "month": "2026-08",
-        "permitCount": 788,
+        "permitCount": 786,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -7234,7 +7234,7 @@
         "sourceValues": [
           {
             "value": "Electrical General Permit",
-            "count": 709
+            "count": 707
           },
           {
             "value": "Electrical TOPS Permit",
@@ -7261,7 +7261,7 @@
     },
     {
       "observedAt": "2026-08-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/foundation/2026-08",
       "value": {
         "category": "foundation",
@@ -7285,12 +7285,12 @@
     },
     {
       "observedAt": "2026-08-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/hvac/2026-08",
       "value": {
         "category": "hvac",
         "month": "2026-08",
-        "permitCount": 1129,
+        "permitCount": 1128,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -7298,7 +7298,7 @@
         "sourceValues": [
           {
             "value": "Mechanical Permit",
-            "count": 1028
+            "count": 1027
           },
           {
             "value": "LSR Mechanical Permit",
@@ -7313,12 +7313,12 @@
     },
     {
       "observedAt": "2026-08-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/plumbing/2026-08",
       "value": {
         "category": "plumbing",
         "month": "2026-08",
-        "permitCount": 1980,
+        "permitCount": 1979,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -7326,7 +7326,7 @@
         "sourceValues": [
           {
             "value": "Plumbing General Permit",
-            "count": 851
+            "count": 850
           },
           {
             "value": "Plumbing Irrigation Permit",
@@ -7334,7 +7334,7 @@
           },
           {
             "value": "Plumbing Gas Permit",
-            "count": 212
+            "count": 211
           },
           {
             "value": "LSR Plumbing Permit",
@@ -7342,7 +7342,7 @@
           },
           {
             "value": "Plumbing Sewer Permit",
-            "count": 199
+            "count": 198
           },
           {
             "value": "Plumbing Backflow Permit",
@@ -7361,12 +7361,12 @@
     },
     {
       "observedAt": "2026-08-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/roofing/2026-08",
       "value": {
         "category": "roofing",
         "month": "2026-08",
-        "permitCount": 394,
+        "permitCount": 393,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -7374,14 +7374,14 @@
         "sourceValues": [
           {
             "value": "Re-Roof Permit",
-            "count": 394
+            "count": 393
           }
         ]
       }
     },
     {
       "observedAt": "2026-08-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/solar/2026-08",
       "value": {
         "category": "solar",
@@ -7401,7 +7401,7 @@
     },
     {
       "observedAt": "2026-08-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/trees/2026-08",
       "value": {
         "category": "trees",
@@ -7817,13 +7817,13 @@
     },
     {
       "observedAt": "2026-09-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/all-trades/2026-09",
       "value": {
         "category": null,
         "scope": "all-trades",
         "month": "2026-09",
-        "permitCount": 4675,
+        "permitCount": 4673,
         "mappingVersion": "trades-v3",
         "mechanisms": [],
         "sourceValues": []
@@ -7831,12 +7831,12 @@
     },
     {
       "observedAt": "2026-09-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/electrical/2026-09",
       "value": {
         "category": "electrical",
         "month": "2026-09",
-        "permitCount": 810,
+        "permitCount": 809,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -7844,15 +7844,15 @@
         "sourceValues": [
           {
             "value": "Electrical General Permit",
-            "count": 728
+            "count": 727
           },
           {
             "value": "Electrical TOPS Permit",
-            "count": 77
+            "count": 76
           },
           {
             "value": "Electrical TML Permit",
-            "count": 27
+            "count": 26
           },
           {
             "value": "Electrical Reconnect Permit",
@@ -7867,7 +7867,7 @@
     },
     {
       "observedAt": "2026-09-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/foundation/2026-09",
       "value": {
         "category": "foundation",
@@ -7887,12 +7887,12 @@
     },
     {
       "observedAt": "2026-09-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/hvac/2026-09",
       "value": {
         "category": "hvac",
         "month": "2026-09",
-        "permitCount": 1064,
+        "permitCount": 1063,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -7900,7 +7900,7 @@
         "sourceValues": [
           {
             "value": "Mechanical Permit",
-            "count": 968
+            "count": 967
           },
           {
             "value": "LSR Mechanical Permit",
@@ -7915,7 +7915,7 @@
     },
     {
       "observedAt": "2026-09-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/plumbing/2026-09",
       "value": {
         "category": "plumbing",
@@ -7944,7 +7944,7 @@
           },
           {
             "value": "Plumbing Sewer Permit",
-            "count": 173
+            "count": 172
           },
           {
             "value": "Plumbing Backflow Permit",
@@ -7963,7 +7963,7 @@
     },
     {
       "observedAt": "2026-09-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/roofing/2026-09",
       "value": {
         "category": "roofing",
@@ -7983,12 +7983,12 @@
     },
     {
       "observedAt": "2026-09-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/solar/2026-09",
       "value": {
         "category": "solar",
         "month": "2026-09",
-        "permitCount": 51,
+        "permitCount": 50,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -7996,14 +7996,14 @@
         "sourceValues": [
           {
             "value": "Solar - Photovoltaic Permit",
-            "count": 51
+            "count": 50
           }
         ]
       }
     },
     {
       "observedAt": "2026-09-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/trees/2026-09",
       "value": {
         "category": "trees",
@@ -8227,7 +8227,7 @@
     },
     {
       "observedAt": "2026-10-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/all-trades/2026-10",
       "value": {
         "category": null,
@@ -8241,7 +8241,7 @@
     },
     {
       "observedAt": "2026-10-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/electrical/2026-10",
       "value": {
         "category": "electrical",
@@ -8258,7 +8258,7 @@
           },
           {
             "value": "Electrical TOPS Permit",
-            "count": 124
+            "count": 125
           },
           {
             "value": "Electrical TML Permit",
@@ -8281,7 +8281,7 @@
     },
     {
       "observedAt": "2026-10-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/foundation/2026-10",
       "value": {
         "category": "foundation",
@@ -8305,12 +8305,12 @@
     },
     {
       "observedAt": "2026-10-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/hvac/2026-10",
       "value": {
         "category": "hvac",
         "month": "2026-10",
-        "permitCount": 776,
+        "permitCount": 777,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -8318,7 +8318,7 @@
         "sourceValues": [
           {
             "value": "Mechanical Permit",
-            "count": 703
+            "count": 704
           },
           {
             "value": "LSR Mechanical Permit",
@@ -8333,12 +8333,12 @@
     },
     {
       "observedAt": "2026-10-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/plumbing/2026-10",
       "value": {
         "category": "plumbing",
         "month": "2026-10",
-        "permitCount": 1901,
+        "permitCount": 1902,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -8346,7 +8346,7 @@
         "sourceValues": [
           {
             "value": "Plumbing General Permit",
-            "count": 805
+            "count": 807
           },
           {
             "value": "Plumbing Irrigation Permit",
@@ -8362,7 +8362,7 @@
           },
           {
             "value": "Plumbing Sewer Permit",
-            "count": 203
+            "count": 204
           },
           {
             "value": "Plumbing Completion Permit",
@@ -8381,7 +8381,7 @@
     },
     {
       "observedAt": "2026-10-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/roofing/2026-10",
       "value": {
         "category": "roofing",
@@ -8401,7 +8401,7 @@
     },
     {
       "observedAt": "2026-10-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/solar/2026-10",
       "value": {
         "category": "solar",
@@ -8421,7 +8421,7 @@
     },
     {
       "observedAt": "2026-10-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/trees/2026-10",
       "value": {
         "category": "trees",
@@ -8445,13 +8445,13 @@
     },
     {
       "observedAt": "2026-11-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/all-trades/2026-11",
       "value": {
         "category": null,
         "scope": "all-trades",
         "month": "2026-11",
-        "permitCount": 2704,
+        "permitCount": 3549,
         "mappingVersion": "trades-v3",
         "mechanisms": [],
         "sourceValues": []
@@ -8459,12 +8459,12 @@
     },
     {
       "observedAt": "2026-11-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/electrical/2026-11",
       "value": {
         "category": "electrical",
         "month": "2026-11",
-        "permitCount": 488,
+        "permitCount": 624,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -8472,35 +8472,35 @@
         "sourceValues": [
           {
             "value": "Electrical General Permit",
-            "count": 429
+            "count": 556
           },
           {
             "value": "Electrical TOPS Permit",
-            "count": 48
-          },
-          {
-            "value": "Electrical Reconnect Permit",
-            "count": 15
+            "count": 53
           },
           {
             "value": "Electrical TML Permit",
-            "count": 15
+            "count": 18
+          },
+          {
+            "value": "Electrical Reconnect Permit",
+            "count": 17
           },
           {
             "value": "Electrical Completion Permit",
-            "count": 10
+            "count": 12
           }
         ]
       }
     },
     {
       "observedAt": "2026-11-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/foundation/2026-11",
       "value": {
         "category": "foundation",
         "month": "2026-11",
-        "permitCount": 172,
+        "permitCount": 232,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -8508,7 +8508,7 @@
         "sourceValues": [
           {
             "value": "Foundation Repair Permit",
-            "count": 171
+            "count": 231
           },
           {
             "value": "Comm Foundation Permit",
@@ -8519,12 +8519,12 @@
     },
     {
       "observedAt": "2026-11-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/hvac/2026-11",
       "value": {
         "category": "hvac",
         "month": "2026-11",
-        "permitCount": 415,
+        "permitCount": 554,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -8532,27 +8532,27 @@
         "sourceValues": [
           {
             "value": "Mechanical Permit",
-            "count": 383
+            "count": 502
           },
           {
             "value": "LSR Mechanical Permit",
-            "count": 27
+            "count": 46
           },
           {
             "value": "Mechanical Completion Permit",
-            "count": 5
+            "count": 6
           }
         ]
       }
     },
     {
       "observedAt": "2026-11-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/plumbing/2026-11",
       "value": {
         "category": "plumbing",
         "month": "2026-11",
-        "permitCount": 1210,
+        "permitCount": 1639,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -8560,47 +8560,47 @@
         "sourceValues": [
           {
             "value": "Plumbing General Permit",
-            "count": 465
+            "count": 603
           },
           {
             "value": "Plumbing Irrigation Permit",
-            "count": 286
+            "count": 388
           },
           {
             "value": "Plumbing Gas Permit",
-            "count": 225
-          },
-          {
-            "value": "Plumbing Sewer Permit",
-            "count": 144
+            "count": 279
           },
           {
             "value": "LSR Plumbing Permit",
-            "count": 139
+            "count": 246
+          },
+          {
+            "value": "Plumbing Sewer Permit",
+            "count": 174
           },
           {
             "value": "Plumbing Backflow Permit",
-            "count": 27
+            "count": 34
           },
           {
             "value": "Plumbing Completion Permit",
-            "count": 5
+            "count": 9
           },
           {
             "value": "Plumbing Medical Gas Permit",
-            "count": 3
+            "count": 4
           }
         ]
       }
     },
     {
       "observedAt": "2026-11-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/roofing/2026-11",
       "value": {
         "category": "roofing",
         "month": "2026-11",
-        "permitCount": 245,
+        "permitCount": 314,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -8608,19 +8608,19 @@
         "sourceValues": [
           {
             "value": "Re-Roof Permit",
-            "count": 245
+            "count": 314
           }
         ]
       }
     },
     {
       "observedAt": "2026-11-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/solar/2026-11",
       "value": {
         "category": "solar",
         "month": "2026-11",
-        "permitCount": 28,
+        "permitCount": 34,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -8628,19 +8628,19 @@
         "sourceValues": [
           {
             "value": "Solar - Photovoltaic Permit",
-            "count": 28
+            "count": 34
           }
         ]
       }
     },
     {
       "observedAt": "2026-11-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-05T17:57:41.369Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
       "key": "trades-v3/trees/2026-11",
       "value": {
         "category": "trees",
         "month": "2026-11",
-        "permitCount": 283,
+        "permitCount": 310,
         "mappingVersion": "trades-v3",
         "mechanisms": [
           "permit-type"
@@ -8648,11 +8648,225 @@
         "sourceValues": [
           {
             "value": "Tree Affidavit Permit",
-            "count": 259
+            "count": 282
           },
           {
             "value": "Tree Permit",
-            "count": 24
+            "count": 28
+          }
+        ]
+      }
+    },
+    {
+      "observedAt": "2026-12-01T00:00:00.000Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
+      "key": "trades-v3/all-trades/2026-12",
+      "value": {
+        "category": null,
+        "scope": "all-trades",
+        "month": "2026-12",
+        "permitCount": 730,
+        "mappingVersion": "trades-v3",
+        "mechanisms": [],
+        "sourceValues": []
+      }
+    },
+    {
+      "observedAt": "2026-12-01T00:00:00.000Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
+      "key": "trades-v3/electrical/2026-12",
+      "value": {
+        "category": "electrical",
+        "month": "2026-12",
+        "permitCount": 147,
+        "mappingVersion": "trades-v3",
+        "mechanisms": [
+          "permit-type"
+        ],
+        "sourceValues": [
+          {
+            "value": "Electrical General Permit",
+            "count": 125
+          },
+          {
+            "value": "Electrical TOPS Permit",
+            "count": 11
+          },
+          {
+            "value": "Electrical Reconnect Permit",
+            "count": 10
+          },
+          {
+            "value": "Electrical TML Permit",
+            "count": 5
+          },
+          {
+            "value": "Electrical Completion Permit",
+            "count": 1
+          },
+          {
+            "value": "LSR Electrical Permit",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "observedAt": "2026-12-01T00:00:00.000Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
+      "key": "trades-v3/foundation/2026-12",
+      "value": {
+        "category": "foundation",
+        "month": "2026-12",
+        "permitCount": 46,
+        "mappingVersion": "trades-v3",
+        "mechanisms": [
+          "permit-type"
+        ],
+        "sourceValues": [
+          {
+            "value": "Foundation Repair Permit",
+            "count": 46
+          }
+        ]
+      }
+    },
+    {
+      "observedAt": "2026-12-01T00:00:00.000Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
+      "key": "trades-v3/hvac/2026-12",
+      "value": {
+        "category": "hvac",
+        "month": "2026-12",
+        "permitCount": 118,
+        "mappingVersion": "trades-v3",
+        "mechanisms": [
+          "permit-type"
+        ],
+        "sourceValues": [
+          {
+            "value": "Mechanical Permit",
+            "count": 109
+          },
+          {
+            "value": "LSR Mechanical Permit",
+            "count": 6
+          },
+          {
+            "value": "Mechanical Completion Permit",
+            "count": 3
+          }
+        ]
+      }
+    },
+    {
+      "observedAt": "2026-12-01T00:00:00.000Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
+      "key": "trades-v3/plumbing/2026-12",
+      "value": {
+        "category": "plumbing",
+        "month": "2026-12",
+        "permitCount": 349,
+        "mappingVersion": "trades-v3",
+        "mechanisms": [
+          "permit-type"
+        ],
+        "sourceValues": [
+          {
+            "value": "Plumbing General Permit",
+            "count": 154
+          },
+          {
+            "value": "Plumbing Irrigation Permit",
+            "count": 74
+          },
+          {
+            "value": "Plumbing Gas Permit",
+            "count": 61
+          },
+          {
+            "value": "Plumbing Sewer Permit",
+            "count": 38
+          },
+          {
+            "value": "LSR Plumbing Permit",
+            "count": 34
+          },
+          {
+            "value": "Plumbing Backflow Permit",
+            "count": 8
+          },
+          {
+            "value": "Plumbing Completion Permit",
+            "count": 2
+          },
+          {
+            "value": "Plumbing Medical Gas Permit",
+            "count": 2
+          }
+        ]
+      }
+    },
+    {
+      "observedAt": "2026-12-01T00:00:00.000Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
+      "key": "trades-v3/roofing/2026-12",
+      "value": {
+        "category": "roofing",
+        "month": "2026-12",
+        "permitCount": 66,
+        "mappingVersion": "trades-v3",
+        "mechanisms": [
+          "permit-type"
+        ],
+        "sourceValues": [
+          {
+            "value": "Re-Roof Permit",
+            "count": 66
+          }
+        ]
+      }
+    },
+    {
+      "observedAt": "2026-12-01T00:00:00.000Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
+      "key": "trades-v3/solar/2026-12",
+      "value": {
+        "category": "solar",
+        "month": "2026-12",
+        "permitCount": 18,
+        "mappingVersion": "trades-v3",
+        "mechanisms": [
+          "permit-type"
+        ],
+        "sourceValues": [
+          {
+            "value": "Solar - Photovoltaic Permit",
+            "count": 18
+          }
+        ]
+      }
+    },
+    {
+      "observedAt": "2026-12-01T00:00:00.000Z",
+      "ingestedAt": "2026-12-06T17:51:56.550Z",
+      "key": "trades-v3/trees/2026-12",
+      "value": {
+        "category": "trees",
+        "month": "2026-12",
+        "permitCount": 15,
+        "mappingVersion": "trades-v3",
+        "mechanisms": [
+          "permit-type"
+        ],
+        "sourceValues": [
+          {
+            "value": "Tree Affidavit Permit",
+            "count": 14
+          },
+          {
+            "value": "Tree Permit",
+            "count": 1
           }
         ]
       }
