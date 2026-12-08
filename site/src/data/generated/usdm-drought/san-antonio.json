@@ -3,8 +3,8 @@
   "location": "san-antonio",
   "methodologyVersion": "v1",
   "status": "live",
-  "lastAttemptAt": "2026-12-07T22:50:28.877Z",
-  "lastSuccessAt": "2026-12-07T22:50:28.877Z",
+  "lastAttemptAt": "2026-12-08T21:21:21.950Z",
+  "lastSuccessAt": "2026-12-08T21:21:21.950Z",
   "lastError": null,
   "source": {
     "name": "U.S. Drought Monitor",
@@ -737,7 +737,7 @@
     },
     {
       "observedAt": "2026-11-03T00:00:00.000Z",
-      "ingestedAt": "2026-12-07T22:50:28.978Z",
+      "ingestedAt": "2026-12-08T21:21:22.123Z",
       "key": "48029-2026-11-03T00:00:00",
       "value": {
         "droughtIndex": "D2 — Severe Drought (1% of county)",
@@ -747,7 +747,7 @@
     },
     {
       "observedAt": "2026-11-03T00:00:00.000Z",
-      "ingestedAt": "2026-12-07T22:50:29.065Z",
+      "ingestedAt": "2026-12-08T21:21:22.379Z",
       "key": "48091-2026-11-03T00:00:00",
       "value": {
         "droughtIndex": "D1 — Moderate Drought (19% of county)",
@@ -757,7 +757,7 @@
     },
     {
       "observedAt": "2026-11-03T00:00:00.000Z",
-      "ingestedAt": "2026-12-07T22:50:29.278Z",
+      "ingestedAt": "2026-12-08T21:21:22.493Z",
       "key": "48187-2026-11-03T00:00:00",
       "value": {
         "droughtIndex": "D1 — Moderate Drought (72% of county)",
@@ -767,7 +767,7 @@
     },
     {
       "observedAt": "2026-11-10T00:00:00.000Z",
-      "ingestedAt": "2026-12-07T22:50:28.978Z",
+      "ingestedAt": "2026-12-08T21:21:22.123Z",
       "key": "48029-2026-11-10T00:00:00",
       "value": {
         "droughtIndex": "D1 — Moderate Drought (11% of county)",
@@ -777,7 +777,7 @@
     },
     {
       "observedAt": "2026-11-10T00:00:00.000Z",
-      "ingestedAt": "2026-12-07T22:50:29.065Z",
+      "ingestedAt": "2026-12-08T21:21:22.379Z",
       "key": "48091-2026-11-10T00:00:00",
       "value": {
         "droughtIndex": "D0 — Abnormally Dry (25% of county)",
@@ -787,7 +787,7 @@
     },
     {
       "observedAt": "2026-11-10T00:00:00.000Z",
-      "ingestedAt": "2026-12-07T22:50:29.278Z",
+      "ingestedAt": "2026-12-08T21:21:22.493Z",
       "key": "48187-2026-11-10T00:00:00",
       "value": {
         "droughtIndex": "D1 — Moderate Drought (43% of county)",
@@ -797,7 +797,7 @@
     },
     {
       "observedAt": "2026-11-17T00:00:00.000Z",
-      "ingestedAt": "2026-12-07T22:50:28.978Z",
+      "ingestedAt": "2026-12-08T21:21:22.123Z",
       "key": "48029-2026-11-17T00:00:00",
       "value": {
         "droughtIndex": "D1 — Moderate Drought (11% of county)",
@@ -807,7 +807,7 @@
     },
     {
       "observedAt": "2026-11-17T00:00:00.000Z",
-      "ingestedAt": "2026-12-07T22:50:29.065Z",
+      "ingestedAt": "2026-12-08T21:21:22.379Z",
       "key": "48091-2026-11-17T00:00:00",
       "value": {
         "droughtIndex": "D0 — Abnormally Dry (25% of county)",
@@ -817,7 +817,7 @@
     },
     {
       "observedAt": "2026-11-17T00:00:00.000Z",
-      "ingestedAt": "2026-12-07T22:50:29.278Z",
+      "ingestedAt": "2026-12-08T21:21:22.493Z",
       "key": "48187-2026-11-17T00:00:00",
       "value": {
         "droughtIndex": "D1 — Moderate Drought (1% of county)",
@@ -827,7 +827,7 @@
     },
     {
       "observedAt": "2026-11-24T00:00:00.000Z",
-      "ingestedAt": "2026-12-07T22:50:28.978Z",
+      "ingestedAt": "2026-12-08T21:21:22.123Z",
       "key": "48029-2026-11-24T00:00:00",
       "value": {
         "droughtIndex": "D1 — Moderate Drought (11% of county)",
@@ -837,7 +837,7 @@
     },
     {
       "observedAt": "2026-11-24T00:00:00.000Z",
-      "ingestedAt": "2026-12-07T22:50:29.065Z",
+      "ingestedAt": "2026-12-08T21:21:22.379Z",
       "key": "48091-2026-11-24T00:00:00",
       "value": {
         "droughtIndex": "D0 — Abnormally Dry (25% of county)",
@@ -847,7 +847,7 @@
     },
     {
       "observedAt": "2026-11-24T00:00:00.000Z",
-      "ingestedAt": "2026-12-07T22:50:29.278Z",
+      "ingestedAt": "2026-12-08T21:21:22.493Z",
       "key": "48187-2026-11-24T00:00:00",
       "value": {
         "droughtIndex": "D1 — Moderate Drought (1% of county)",
@@ -857,7 +857,7 @@
     },
     {
       "observedAt": "2026-12-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-07T22:50:28.978Z",
+      "ingestedAt": "2026-12-08T21:21:22.123Z",
       "key": "48029-2026-12-01T00:00:00",
       "value": {
         "droughtIndex": "D1 — Moderate Drought (11% of county)",
@@ -867,7 +867,7 @@
     },
     {
       "observedAt": "2026-12-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-07T22:50:29.065Z",
+      "ingestedAt": "2026-12-08T21:21:22.379Z",
       "key": "48091-2026-12-01T00:00:00",
       "value": {
         "droughtIndex": "D0 — Abnormally Dry (25% of county)",
@@ -877,7 +877,7 @@
     },
     {
       "observedAt": "2026-12-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-07T22:50:29.278Z",
+      "ingestedAt": "2026-12-08T21:21:22.493Z",
       "key": "48187-2026-12-01T00:00:00",
       "value": {
         "droughtIndex": "D1 — Moderate Drought (1% of county)",

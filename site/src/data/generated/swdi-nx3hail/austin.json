@@ -3,7 +3,7 @@
   "location": "austin",
   "methodologyVersion": "v1",
   "status": "stale",
-  "lastAttemptAt": "2026-12-07T22:50:26.790Z",
+  "lastAttemptAt": "2026-12-08T21:21:18.295Z",
   "lastSuccessAt": "2026-12-04T17:55:53.556Z",
   "lastError": "SWDI nx3hail response is missing expected column(s) ZTIME, LON, LAT, WSR_ID, CELL_ID, PROB, SEVPROB, MAXSIZE. Columns returned: summary. The product's shape has changed — read the response before changing this fetcher.",
   "source": {

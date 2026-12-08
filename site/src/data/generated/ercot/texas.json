@@ -3,9 +3,9 @@
   "location": "texas",
   "methodologyVersion": "v1",
   "status": "sample",
-  "lastAttemptAt": "2026-12-07T22:50:47.719Z",
+  "lastAttemptAt": "2026-12-08T21:21:33.859Z",
   "lastSuccessAt": null,
-  "lastError": "TODO(HANDOFF.md Seam 1): fetchRaw() for \"ercot/texas\" is not implemented yet. Requested window 2025-12-07T22:50:47.719Z .. 2026-12-07T22:50:47.719Z.",
+  "lastError": "TODO(HANDOFF.md Seam 1): fetchRaw() for \"ercot/texas\" is not implemented yet. Requested window 2025-12-08T21:21:33.859Z .. 2026-12-08T21:21:33.859Z.",
   "source": {
     "name": "ERCOT",
     "url": "https://www.ercot.com"

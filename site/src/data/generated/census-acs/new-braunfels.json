@@ -3,8 +3,8 @@
   "location": "new-braunfels",
   "methodologyVersion": "v1",
   "status": "live",
-  "lastAttemptAt": "2026-12-07T22:50:31.649Z",
-  "lastSuccessAt": "2026-12-07T22:50:31.649Z",
+  "lastAttemptAt": "2026-12-08T21:21:25.321Z",
+  "lastSuccessAt": "2026-12-08T21:21:25.321Z",
   "lastError": null,
   "source": {
     "name": "Census ACS",
@@ -27,7 +27,7 @@
     },
     {
       "observedAt": "2024-01-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-07T22:50:32.207Z",
+      "ingestedAt": "2026-12-08T21:21:25.954Z",
       "key": "acs5-2024",
       "value": {
         "medianHomeAgeYears": 20,
