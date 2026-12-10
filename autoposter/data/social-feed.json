@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T21:22:21+00:00",
+  "generated_at": "2026-12-10T00:03:49+00:00",
   "coverage": [
     "austin_metro",
     "san_antonio_metro",
@@ -49,18 +49,18 @@
           "mom": -98.0
         },
         "permit_activity_plumbing": {
-          "value": 1215.0,
+          "value": 1214.0,
           "source": "City of Austin Issued Construction Permits (Socrata)",
           "as_of": "2026-11-01",
-          "vs_baseline": -19.2857,
-          "mom": -22.0
+          "vs_baseline": -20.2143,
+          "mom": -23.0
         },
         "permit_activity_roofing": {
-          "value": 159.0,
+          "value": 158.0,
           "source": "City of Austin Issued Construction Permits (Socrata)",
           "as_of": "2026-11-01",
-          "vs_baseline": 0.1429,
-          "mom": -34.0
+          "vs_baseline": -0.8571,
+          "mom": -35.0
         },
         "permit_activity_solar": {
           "value": 53.0,
@@ -268,9 +268,9 @@
       "area_id": "austin_metro",
       "metric": "permit_activity_roofing",
       "angle": "reveal",
-      "surprise_score": 0.178,
+      "surprise_score": 0.184,
       "why": "a modest move against its own history",
-      "figure": "159 roofing permits in 2026-11, -18% month over month",
+      "figure": "158 roofing permits in 2026-11, -18% month over month",
       "source": "City of Austin Issued Construction Permits (Socrata)",
       "as_of": "2026-11-01",
       "suppressed": false
@@ -280,9 +280,9 @@
       "area_id": "austin_metro",
       "metric": "permit_activity_plumbing",
       "angle": "reveal",
-      "surprise_score": 0.115,
+      "surprise_score": 0.117,
       "why": "a modest move against its own history",
-      "figure": "1,215 plumbing permits in 2026-11, -2% month over month",
+      "figure": "1,214 plumbing permits in 2026-11, -2% month over month",
       "source": "City of Austin Issued Construction Permits (Socrata)",
       "as_of": "2026-11-01",
       "suppressed": false
