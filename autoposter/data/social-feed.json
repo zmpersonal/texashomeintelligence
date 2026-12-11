@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T00:03:49+00:00",
+  "generated_at": "2026-12-11T02:36:42+00:00",
   "coverage": [
     "austin_metro",
     "san_antonio_metro",
@@ -14,8 +14,8 @@
         "drought_stage": {
           "value": 1.0,
           "source": "U.S. Drought Monitor",
-          "as_of": "2026-12-01",
-          "vs_baseline": -1.2985,
+          "as_of": "2026-12-08",
+          "vs_baseline": -1.2794,
           "wow": 0.0
         },
         "cooling_degree_days": {
@@ -29,7 +29,7 @@
           "value": 1411.0,
           "source": "City of Austin Issued Construction Permits (Socrata)",
           "as_of": "2026-11-01",
-          "vs_baseline": 54.9286,
+          "vs_baseline": 55.1429,
           "mom": -114.0
         },
         "permit_activity_energy_storage": {
@@ -42,17 +42,17 @@
           ]
         },
         "permit_activity_hvac": {
-          "value": 790.0,
+          "value": 789.0,
           "source": "City of Austin Issued Construction Permits (Socrata)",
           "as_of": "2026-11-01",
-          "vs_baseline": -115.0,
-          "mom": -98.0
+          "vs_baseline": -115.7857,
+          "mom": -99.0
         },
         "permit_activity_plumbing": {
           "value": 1214.0,
           "source": "City of Austin Issued Construction Permits (Socrata)",
           "as_of": "2026-11-01",
-          "vs_baseline": -20.2143,
+          "vs_baseline": -19.8571,
           "mom": -23.0
         },
         "permit_activity_roofing": {
@@ -78,8 +78,8 @@
         "drought_stage": {
           "value": 1.0,
           "source": "U.S. Drought Monitor",
-          "as_of": "2026-12-01",
-          "vs_baseline": -1.5224,
+          "as_of": "2026-12-08",
+          "vs_baseline": -1.5,
           "wow": 0.0
         },
         "cooling_degree_days": {
@@ -244,9 +244,9 @@
       "area_id": "austin_metro",
       "metric": "permit_activity_hvac",
       "angle": "reveal",
-      "surprise_score": 0.212,
+      "surprise_score": 0.213,
       "why": "a modest move against its own history",
-      "figure": "790 HVAC permits in 2026-11, -11% month over month",
+      "figure": "789 HVAC permits in 2026-11, -11% month over month",
       "source": "City of Austin Issued Construction Permits (Socrata)",
       "as_of": "2026-11-01",
       "suppressed": false
@@ -280,7 +280,7 @@
       "area_id": "austin_metro",
       "metric": "permit_activity_plumbing",
       "angle": "reveal",
-      "surprise_score": 0.117,
+      "surprise_score": 0.116,
       "why": "a modest move against its own history",
       "figure": "1,214 plumbing permits in 2026-11, -2% month over month",
       "source": "City of Austin Issued Construction Permits (Socrata)",
