@@ -3,8 +3,8 @@
   "location": "austin",
   "methodologyVersion": "v1",
   "status": "live",
-  "lastAttemptAt": "2026-12-10T00:03:31.012Z",
-  "lastSuccessAt": "2026-12-10T00:03:31.012Z",
+  "lastAttemptAt": "2026-12-11T02:36:27.024Z",
+  "lastSuccessAt": "2026-12-11T02:36:27.024Z",
   "lastError": null,
   "source": {
     "name": "Austin Water",
@@ -1015,6 +1015,16 @@
       "observedAt": "2026-12-10T00:00:00.000Z",
       "ingestedAt": "2026-12-10T00:03:33.797Z",
       "key": "austin-water-2026-12-10",
+      "value": {
+        "stage": "Conservation Stage",
+        "strategy": "cue-near-stage",
+        "sourceUrl": "https://www.austintexas.gov/water/austin-water-drought-response"
+      }
+    },
+    {
+      "observedAt": "2026-12-11T00:00:00.000Z",
+      "ingestedAt": "2026-12-11T02:36:27.142Z",
+      "key": "austin-water-2026-12-11",
       "value": {
         "stage": "Conservation Stage",
         "strategy": "cue-near-stage",

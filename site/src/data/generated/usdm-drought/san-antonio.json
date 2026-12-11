@@ -3,8 +3,8 @@
   "location": "san-antonio",
   "methodologyVersion": "v1",
   "status": "live",
-  "lastAttemptAt": "2026-12-10T00:03:02.550Z",
-  "lastSuccessAt": "2026-12-10T00:03:02.550Z",
+  "lastAttemptAt": "2026-12-11T02:36:01.811Z",
+  "lastSuccessAt": "2026-12-11T02:36:01.811Z",
   "lastError": null,
   "source": {
     "name": "U.S. Drought Monitor",
@@ -767,7 +767,7 @@
     },
     {
       "observedAt": "2026-11-10T00:00:00.000Z",
-      "ingestedAt": "2026-12-10T00:03:02.637Z",
+      "ingestedAt": "2026-12-11T02:36:01.909Z",
       "key": "48029-2026-11-10T00:00:00",
       "value": {
         "droughtIndex": "D1 — Moderate Drought (11% of county)",
@@ -777,7 +777,7 @@
     },
     {
       "observedAt": "2026-11-10T00:00:00.000Z",
-      "ingestedAt": "2026-12-10T00:03:02.722Z",
+      "ingestedAt": "2026-12-11T02:36:02.007Z",
       "key": "48091-2026-11-10T00:00:00",
       "value": {
         "droughtIndex": "D0 — Abnormally Dry (25% of county)",
@@ -787,7 +787,7 @@
     },
     {
       "observedAt": "2026-11-10T00:00:00.000Z",
-      "ingestedAt": "2026-12-10T00:03:02.808Z",
+      "ingestedAt": "2026-12-11T02:36:02.104Z",
       "key": "48187-2026-11-10T00:00:00",
       "value": {
         "droughtIndex": "D1 — Moderate Drought (43% of county)",
@@ -797,7 +797,7 @@
     },
     {
       "observedAt": "2026-11-17T00:00:00.000Z",
-      "ingestedAt": "2026-12-10T00:03:02.637Z",
+      "ingestedAt": "2026-12-11T02:36:01.909Z",
       "key": "48029-2026-11-17T00:00:00",
       "value": {
         "droughtIndex": "D1 — Moderate Drought (11% of county)",
@@ -807,7 +807,7 @@
     },
     {
       "observedAt": "2026-11-17T00:00:00.000Z",
-      "ingestedAt": "2026-12-10T00:03:02.722Z",
+      "ingestedAt": "2026-12-11T02:36:02.007Z",
       "key": "48091-2026-11-17T00:00:00",
       "value": {
         "droughtIndex": "D0 — Abnormally Dry (25% of county)",
@@ -817,7 +817,7 @@
     },
     {
       "observedAt": "2026-11-17T00:00:00.000Z",
-      "ingestedAt": "2026-12-10T00:03:02.808Z",
+      "ingestedAt": "2026-12-11T02:36:02.104Z",
       "key": "48187-2026-11-17T00:00:00",
       "value": {
         "droughtIndex": "D1 — Moderate Drought (1% of county)",
@@ -827,7 +827,7 @@
     },
     {
       "observedAt": "2026-11-24T00:00:00.000Z",
-      "ingestedAt": "2026-12-10T00:03:02.637Z",
+      "ingestedAt": "2026-12-11T02:36:01.909Z",
       "key": "48029-2026-11-24T00:00:00",
       "value": {
         "droughtIndex": "D1 — Moderate Drought (11% of county)",
@@ -837,7 +837,7 @@
     },
     {
       "observedAt": "2026-11-24T00:00:00.000Z",
-      "ingestedAt": "2026-12-10T00:03:02.722Z",
+      "ingestedAt": "2026-12-11T02:36:02.007Z",
       "key": "48091-2026-11-24T00:00:00",
       "value": {
         "droughtIndex": "D0 — Abnormally Dry (25% of county)",
@@ -847,7 +847,7 @@
     },
     {
       "observedAt": "2026-11-24T00:00:00.000Z",
-      "ingestedAt": "2026-12-10T00:03:02.808Z",
+      "ingestedAt": "2026-12-11T02:36:02.104Z",
       "key": "48187-2026-11-24T00:00:00",
       "value": {
         "droughtIndex": "D1 — Moderate Drought (1% of county)",
@@ -857,7 +857,7 @@
     },
     {
       "observedAt": "2026-12-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-10T00:03:02.637Z",
+      "ingestedAt": "2026-12-11T02:36:01.909Z",
       "key": "48029-2026-12-01T00:00:00",
       "value": {
         "droughtIndex": "D1 — Moderate Drought (11% of county)",
@@ -867,7 +867,7 @@
     },
     {
       "observedAt": "2026-12-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-10T00:03:02.722Z",
+      "ingestedAt": "2026-12-11T02:36:02.007Z",
       "key": "48091-2026-12-01T00:00:00",
       "value": {
         "droughtIndex": "D0 — Abnormally Dry (25% of county)",
@@ -877,8 +877,38 @@
     },
     {
       "observedAt": "2026-12-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-10T00:03:02.808Z",
+      "ingestedAt": "2026-12-11T02:36:02.104Z",
       "key": "48187-2026-12-01T00:00:00",
+      "value": {
+        "droughtIndex": "D1 — Moderate Drought (1% of county)",
+        "county": "Guadalupe",
+        "countyFips": "48187"
+      }
+    },
+    {
+      "observedAt": "2026-12-08T00:00:00.000Z",
+      "ingestedAt": "2026-12-11T02:36:01.909Z",
+      "key": "48029-2026-12-08T00:00:00",
+      "value": {
+        "droughtIndex": "D1 — Moderate Drought (11% of county)",
+        "county": "Bexar",
+        "countyFips": "48029"
+      }
+    },
+    {
+      "observedAt": "2026-12-08T00:00:00.000Z",
+      "ingestedAt": "2026-12-11T02:36:02.007Z",
+      "key": "48091-2026-12-08T00:00:00",
+      "value": {
+        "droughtIndex": "D0 — Abnormally Dry (25% of county)",
+        "county": "Comal",
+        "countyFips": "48091"
+      }
+    },
+    {
+      "observedAt": "2026-12-08T00:00:00.000Z",
+      "ingestedAt": "2026-12-11T02:36:02.104Z",
+      "key": "48187-2026-12-08T00:00:00",
       "value": {
         "droughtIndex": "D1 — Moderate Drought (1% of county)",
         "county": "Guadalupe",
