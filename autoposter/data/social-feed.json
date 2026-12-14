@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T01:09:47+00:00",
+  "generated_at": "2026-12-14T00:52:50+00:00",
   "coverage": [
     "austin_metro",
     "san_antonio_metro",
@@ -90,11 +90,11 @@
           "mom": -365.0
         },
         "permit_activity_electrical": {
-          "value": 624.0,
+          "value": 626.0,
           "source": "City of San Antonio Permits Open Data",
           "as_of": "2026-11-01",
-          "vs_baseline": -176.7143,
-          "mom": -224.0
+          "vs_baseline": -174.4286,
+          "mom": -222.0
         },
         "permit_activity_foundation": {
           "value": 232.0,
@@ -107,15 +107,15 @@
           "value": 554.0,
           "source": "City of San Antonio Permits Open Data",
           "as_of": "2026-11-01",
-          "vs_baseline": -355.5,
+          "vs_baseline": -354.8571,
           "mom": -223.0
         },
         "permit_activity_plumbing": {
           "value": 1639.0,
           "source": "City of San Antonio Permits Open Data",
           "as_of": "2026-11-01",
-          "vs_baseline": -264.9286,
-          "mom": -263.0
+          "vs_baseline": -265.0,
+          "mom": -264.0
         },
         "permit_activity_roofing": {
           "value": 314.0,
@@ -160,9 +160,9 @@
       "area_id": "san_antonio_metro",
       "metric": "permit_activity_electrical",
       "angle": "reveal",
-      "surprise_score": 0.578,
+      "surprise_score": 0.572,
       "why": "a large move against its own history; at a level well outside this area's own range",
-      "figure": "624 electrical permits in 2026-11, -26% month over month",
+      "figure": "626 electrical permits in 2026-11, -26% month over month",
       "source": "City of San Antonio Permits Open Data",
       "as_of": "2026-11-01",
       "suppressed": false
@@ -182,11 +182,11 @@
     {
       "rank": 3,
       "area_id": "san_antonio_metro",
-      "metric": "permit_activity_hvac",
+      "metric": "permit_activity_plumbing",
       "angle": "reveal",
       "surprise_score": 0.382,
-      "why": "at a level well outside this area's own range",
-      "figure": "554 HVAC permits in 2026-11, -29% month over month",
+      "why": "a modest move against its own history",
+      "figure": "1,639 plumbing permits in 2026-11, -14% month over month",
       "source": "City of San Antonio Permits Open Data",
       "as_of": "2026-11-01",
       "suppressed": false
@@ -194,11 +194,11 @@
     {
       "rank": 4,
       "area_id": "san_antonio_metro",
-      "metric": "permit_activity_plumbing",
+      "metric": "permit_activity_hvac",
       "angle": "reveal",
-      "surprise_score": 0.382,
-      "why": "a modest move against its own history",
-      "figure": "1,639 plumbing permits in 2026-11, -14% month over month",
+      "surprise_score": 0.381,
+      "why": "at a level well outside this area's own range",
+      "figure": "554 HVAC permits in 2026-11, -29% month over month",
       "source": "City of San Antonio Permits Open Data",
       "as_of": "2026-11-01",
       "suppressed": false
