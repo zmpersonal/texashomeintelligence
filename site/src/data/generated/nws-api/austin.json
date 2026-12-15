@@ -3,8 +3,8 @@
   "location": "austin",
   "methodologyVersion": "v1",
   "status": "live",
-  "lastAttemptAt": "2026-12-14T00:52:04.808Z",
-  "lastSuccessAt": "2026-12-14T00:52:04.808Z",
+  "lastAttemptAt": "2026-12-15T06:36:13.977Z",
+  "lastSuccessAt": "2026-12-15T06:36:13.977Z",
   "lastError": null,
   "source": {
     "name": "National Weather Service API",
@@ -1199,6 +1199,16 @@
       "value": {
         "forecastHighF": 55,
         "forecastLowF": 35
+      }
+    },
+    {
+      "observedAt": "2026-12-15T05:00:00.000Z",
+      "ingestedAt": "2026-12-15T06:36:14.263Z",
+      "key": "2026-12-14T23:00:00-06:00",
+      "value": {
+        "forecastHighF": 58,
+        "forecastLowF": 34,
+        "activeAlert": "Freeze Warning issued December 15 at 12:33AM CST until December 15 at 8:00AM CST by NWS Austin/San Antonio TX"
       }
     }
   ]
