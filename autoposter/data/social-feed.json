@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T00:52:50+00:00",
+  "generated_at": "2026-12-15T06:37:16+00:00",
   "coverage": [
     "austin_metro",
     "san_antonio_metro",
@@ -29,7 +29,7 @@
           "value": 1411.0,
           "source": "City of Austin Issued Construction Permits (Socrata)",
           "as_of": "2026-11-01",
-          "vs_baseline": 55.3571,
+          "vs_baseline": 55.4286,
           "mom": -112.0
         },
         "permit_activity_energy_storage": {
