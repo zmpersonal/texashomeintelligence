@@ -3,8 +3,8 @@
   "location": "austin",
   "methodologyVersion": "v1",
   "status": "live",
-  "lastAttemptAt": "2026-12-16T04:19:25.834Z",
-  "lastSuccessAt": "2026-12-16T04:19:25.834Z",
+  "lastAttemptAt": "2026-12-16T19:27:27.014Z",
+  "lastSuccessAt": "2026-12-16T19:27:27.014Z",
   "lastError": null,
   "source": {
     "name": "Austin Water",
@@ -1073,7 +1073,7 @@
     },
     {
       "observedAt": "2026-12-16T00:00:00.000Z",
-      "ingestedAt": "2026-12-16T04:19:26.115Z",
+      "ingestedAt": "2026-12-16T19:27:27.520Z",
       "key": "austin-water-2026-12-16",
       "value": {
         "stage": "Conservation Stage",
