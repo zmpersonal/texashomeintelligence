@@ -3,8 +3,8 @@
   "location": "austin",
   "methodologyVersion": "v1",
   "status": "live",
-  "lastAttemptAt": "2026-12-16T19:27:08.635Z",
-  "lastSuccessAt": "2026-12-16T19:27:08.635Z",
+  "lastAttemptAt": "2026-12-17T15:48:06.664Z",
+  "lastSuccessAt": "2026-12-17T15:48:06.664Z",
   "lastError": null,
   "source": {
     "name": "Census ACS",
@@ -27,7 +27,7 @@
     },
     {
       "observedAt": "2024-01-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-16T19:27:09.261Z",
+      "ingestedAt": "2026-12-17T15:48:07.276Z",
       "key": "acs5-2024",
       "value": {
         "medianHomeAgeYears": 27,
