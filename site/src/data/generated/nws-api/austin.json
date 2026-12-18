@@ -3,8 +3,8 @@
   "location": "austin",
   "methodologyVersion": "v1",
   "status": "live",
-  "lastAttemptAt": "2026-12-17T15:48:00.291Z",
-  "lastSuccessAt": "2026-12-17T15:48:00.291Z",
+  "lastAttemptAt": "2026-12-18T15:47:06.339Z",
+  "lastSuccessAt": "2026-12-18T15:47:06.339Z",
   "lastError": null,
   "source": {
     "name": "National Weather Service API",
@@ -1236,6 +1236,15 @@
       "value": {
         "forecastHighF": 62,
         "forecastLowF": 36
+      }
+    },
+    {
+      "observedAt": "2026-12-18T14:00:00.000Z",
+      "ingestedAt": "2026-12-18T15:47:06.558Z",
+      "key": "2026-12-18T08:00:00-06:00",
+      "value": {
+        "forecastHighF": 66,
+        "forecastLowF": 37
       }
     }
   ]
