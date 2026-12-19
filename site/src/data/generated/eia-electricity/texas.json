@@ -2,10 +2,10 @@
   "datasetId": "eia-electricity",
   "location": "texas",
   "methodologyVersion": "v1",
-  "status": "live",
-  "lastAttemptAt": "2026-12-18T15:45:59.616Z",
+  "status": "stale",
+  "lastAttemptAt": "2026-12-19T14:58:47.776Z",
   "lastSuccessAt": "2026-12-18T15:45:59.616Z",
-  "lastError": null,
+  "lastError": "EIA electricity price fetch failed: HTTP 403 from https://api.eia.gov/v2/electricity/retail-sales/data/?api_key=[redacted]&frequency=monthly&data[]=price&facets%5Bstateid%5D[]=TX&facets%5Bsectorid%5D[]=RES&start=2024-10&end=2026-12&sort%5B0%5D%5Bcolumn%5D=period&sort%5B0%5D%5Bdirection%5D=asc&length=5000",
   "source": {
     "name": "EIA Electricity Data (Texas, residential)",
     "url": "https://www.eia.gov/electricity/data.php"
