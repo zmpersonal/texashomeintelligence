@@ -1,9 +1,8 @@
 {
-  "generated_at": "2026-12-18T15:48:15+00:00",
+  "generated_at": "2026-12-19T14:59:56+00:00",
   "coverage": [
     "austin_metro",
-    "san_antonio_metro",
-    "texas"
+    "san_antonio_metro"
   ],
   "week_mode": "live",
   "areas": [
@@ -137,19 +136,6 @@
           "as_of": "2026-11-01",
           "vs_baseline": 27.2857,
           "mom": -159.0
-        }
-      }
-    },
-    {
-      "id": "texas",
-      "type": "state",
-      "metrics": {
-        "energy_price_cents_kwh": {
-          "value": 15.91,
-          "source": "EIA Electricity Data (Texas, residential)",
-          "as_of": "2026-09-01",
-          "vs_baseline": 0.2996,
-          "mom": 0.0
         }
       }
     }
