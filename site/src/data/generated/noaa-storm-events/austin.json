@@ -2,10 +2,10 @@
   "datasetId": "noaa-storm-events",
   "location": "austin",
   "methodologyVersion": "v1",
-  "status": "live",
-  "lastAttemptAt": "2026-12-19T14:58:20.262Z",
+  "status": "stale",
+  "lastAttemptAt": "2026-12-20T15:14:23.249Z",
   "lastSuccessAt": "2026-12-19T14:58:20.262Z",
-  "lastError": null,
+  "lastError": "fetch failed",
   "source": {
     "name": "NOAA Storm Events Database",
     "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/"
