@@ -2,10 +2,10 @@
   "datasetId": "noaa-storm-events",
   "location": "san-antonio",
   "methodologyVersion": "v1",
-  "status": "live",
-  "lastAttemptAt": "2026-12-22T16:43:36.060Z",
+  "status": "stale",
+  "lastAttemptAt": "2026-12-23T16:36:03.931Z",
   "lastSuccessAt": "2026-12-22T16:43:36.060Z",
-  "lastError": null,
+  "lastError": "fetch failed",
   "source": {
     "name": "NOAA Storm Events Database",
     "url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/"
