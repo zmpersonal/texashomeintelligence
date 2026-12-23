@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:56:35+00:00",
+  "generated_at": "2026-12-23T16:39:20+00:00",
   "coverage": [
     "austin_metro",
     "san_antonio_metro"
@@ -25,11 +25,11 @@
           "mom": -404.0
         },
         "permit_activity_electrical": {
-          "value": 1411.0,
+          "value": 1410.0,
           "source": "City of Austin Issued Construction Permits (Socrata)",
           "as_of": "2026-11-01",
-          "vs_baseline": 55.6429,
-          "mom": -111.0
+          "vs_baseline": 54.8571,
+          "mom": -112.0
         },
         "permit_activity_energy_storage": {
           "value": 325.0,
@@ -44,15 +44,15 @@
           "value": 789.0,
           "source": "City of Austin Issued Construction Permits (Socrata)",
           "as_of": "2026-11-01",
-          "vs_baseline": -115.7857,
-          "mom": -99.0
+          "vs_baseline": -115.5714,
+          "mom": -96.0
         },
         "permit_activity_plumbing": {
           "value": 1214.0,
           "source": "City of Austin Issued Construction Permits (Socrata)",
           "as_of": "2026-11-01",
-          "vs_baseline": -19.6429,
-          "mom": -22.0
+          "vs_baseline": -19.4286,
+          "mom": -21.0
         },
         "permit_activity_roofing": {
           "value": 158.0,
@@ -216,11 +216,11 @@
     {
       "rank": 7,
       "area_id": "austin_metro",
-      "metric": "permit_activity_hvac",
+      "metric": "permit_activity_electrical",
       "angle": "reveal",
-      "surprise_score": 0.213,
+      "surprise_score": 0.212,
       "why": "a modest move against its own history",
-      "figure": "789 HVAC permits in 2026-11, -11% month over month",
+      "figure": "1,410 electrical permits in 2026-11, -7% month over month",
       "source": "City of Austin Issued Construction Permits (Socrata)",
       "as_of": "2026-11-01",
       "suppressed": false
@@ -228,11 +228,11 @@
     {
       "rank": 8,
       "area_id": "austin_metro",
-      "metric": "permit_activity_electrical",
+      "metric": "permit_activity_hvac",
       "angle": "reveal",
-      "surprise_score": 0.212,
+      "surprise_score": 0.211,
       "why": "a modest move against its own history",
-      "figure": "1,411 electrical permits in 2026-11, -7% month over month",
+      "figure": "789 HVAC permits in 2026-11, -11% month over month",
       "source": "City of Austin Issued Construction Permits (Socrata)",
       "as_of": "2026-11-01",
       "suppressed": false
@@ -266,7 +266,7 @@
       "area_id": "austin_metro",
       "metric": "permit_activity_plumbing",
       "angle": "reveal",
-      "surprise_score": 0.115,
+      "surprise_score": 0.114,
       "why": "a modest move against its own history",
       "figure": "1,214 plumbing permits in 2026-11, -2% month over month",
       "source": "City of Austin Issued Construction Permits (Socrata)",
