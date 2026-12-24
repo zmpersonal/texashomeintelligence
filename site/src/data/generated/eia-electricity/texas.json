@@ -3,7 +3,7 @@
   "location": "texas",
   "methodologyVersion": "v1",
   "status": "stale",
-  "lastAttemptAt": "2026-12-23T16:36:51.544Z",
+  "lastAttemptAt": "2026-12-24T16:28:27.144Z",
   "lastSuccessAt": "2026-12-18T15:45:59.616Z",
   "lastError": "EIA electricity price fetch failed: HTTP 403 from https://api.eia.gov/v2/electricity/retail-sales/data/?api_key=[redacted]&frequency=monthly&data[]=price&facets%5Bstateid%5D[]=TX&facets%5Bsectorid%5D[]=RES&start=2024-10&end=2026-12&sort%5B0%5D%5Bcolumn%5D=period&sort%5B0%5D%5Bdirection%5D=asc&length=5000",
   "source": {
