@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:39:20+00:00",
+  "generated_at": "2026-12-24T16:30:38+00:00",
   "coverage": [
     "austin_metro",
     "san_antonio_metro"
@@ -13,16 +13,9 @@
         "drought_stage": {
           "value": 1.0,
           "source": "U.S. Drought Monitor",
-          "as_of": "2026-12-15",
-          "vs_baseline": -1.2609,
+          "as_of": "2026-12-22",
+          "vs_baseline": -1.2429,
           "wow": 0.0
-        },
-        "cooling_degree_days": {
-          "value": 291.0,
-          "source": "NOAA NCEI Global Summary of the Month",
-          "as_of": "2026-10-01",
-          "vs_baseline": -67.5385,
-          "mom": -404.0
         },
         "permit_activity_electrical": {
           "value": 1410.0,
@@ -44,21 +37,21 @@
           "value": 789.0,
           "source": "City of Austin Issued Construction Permits (Socrata)",
           "as_of": "2026-11-01",
-          "vs_baseline": -115.5714,
+          "vs_baseline": -115.5,
           "mom": -96.0
         },
         "permit_activity_plumbing": {
           "value": 1214.0,
           "source": "City of Austin Issued Construction Permits (Socrata)",
           "as_of": "2026-11-01",
-          "vs_baseline": -19.4286,
+          "vs_baseline": -19.3571,
           "mom": -21.0
         },
         "permit_activity_roofing": {
           "value": 158.0,
           "source": "City of Austin Issued Construction Permits (Socrata)",
           "as_of": "2026-11-01",
-          "vs_baseline": -0.7857,
+          "vs_baseline": -0.7143,
           "mom": -35.0
         },
         "permit_activity_solar": {
@@ -77,16 +70,9 @@
         "drought_stage": {
           "value": 1.0,
           "source": "U.S. Drought Monitor",
-          "as_of": "2026-12-15",
-          "vs_baseline": -1.4783,
+          "as_of": "2026-12-22",
+          "vs_baseline": -1.4571,
           "wow": 0.0
-        },
-        "cooling_degree_days": {
-          "value": 324.0,
-          "source": "NOAA NCEI Global Summary of the Month",
-          "as_of": "2026-10-01",
-          "vs_baseline": -39.9231,
-          "mom": -365.0
         },
         "permit_activity_electrical": {
           "value": 626.0,
@@ -254,7 +240,7 @@
       "area_id": "austin_metro",
       "metric": "permit_activity_roofing",
       "angle": "reveal",
-      "surprise_score": 0.185,
+      "surprise_score": 0.184,
       "why": "a modest move against its own history",
       "figure": "158 roofing permits in 2026-11, -18% month over month",
       "source": "City of Austin Issued Construction Permits (Socrata)",
