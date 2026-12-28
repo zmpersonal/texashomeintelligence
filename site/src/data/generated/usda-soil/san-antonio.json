@@ -3,8 +3,8 @@
   "location": "san-antonio",
   "methodologyVersion": "v1",
   "status": "live",
-  "lastAttemptAt": "2026-12-27T16:08:36.684Z",
-  "lastSuccessAt": "2026-12-27T16:08:36.684Z",
+  "lastAttemptAt": "2026-12-28T20:00:23.547Z",
+  "lastSuccessAt": "2026-12-28T20:00:23.547Z",
   "lastError": null,
   "source": {
     "name": "USDA Soil Data Access",
@@ -39,8 +39,8 @@
       }
     },
     {
-      "observedAt": "2026-12-27T16:08:36.910Z",
-      "ingestedAt": "2026-12-27T16:08:36.910Z",
+      "observedAt": "2026-12-28T20:00:24.064Z",
+      "ingestedAt": "2026-12-28T20:00:24.064Z",
       "key": "2026-12",
       "value": {
         "soilType": "Branyon clay, 0 to 1 percent slopes",

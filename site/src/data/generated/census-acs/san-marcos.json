@@ -3,8 +3,8 @@
   "location": "san-marcos",
   "methodologyVersion": "v1",
   "status": "live",
-  "lastAttemptAt": "2026-12-27T16:08:39.377Z",
-  "lastSuccessAt": "2026-12-27T16:08:39.377Z",
+  "lastAttemptAt": "2026-12-28T20:00:26.159Z",
+  "lastSuccessAt": "2026-12-28T20:00:26.159Z",
   "lastError": null,
   "source": {
     "name": "Census ACS",
@@ -27,7 +27,7 @@
     },
     {
       "observedAt": "2024-01-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-27T16:08:39.976Z",
+      "ingestedAt": "2026-12-28T20:00:26.740Z",
       "key": "acs5-2024",
       "value": {
         "medianHomeAgeYears": 25,
