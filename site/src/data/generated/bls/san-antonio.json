@@ -3,8 +3,8 @@
   "location": "san-antonio",
   "methodologyVersion": "v1",
   "status": "live",
-  "lastAttemptAt": "2026-12-28T20:00:26.998Z",
-  "lastSuccessAt": "2026-12-28T20:00:26.998Z",
+  "lastAttemptAt": "2026-12-29T17:14:10.044Z",
+  "lastSuccessAt": "2026-12-29T17:14:10.044Z",
   "lastError": null,
   "source": {
     "name": "BLS Occupational Employment and Wage Statistics",
@@ -13,7 +13,7 @@
   "observations": [
     {
       "observedAt": "2025-01-01T00:00:00.000Z",
-      "ingestedAt": "2026-12-28T20:00:27.078Z",
+      "ingestedAt": "2026-12-29T17:14:10.186Z",
       "key": "OEUM004170000000047215208-2025",
       "value": {
         "trade": "Plumbers, Pipefitters, and Steamfitters (San Antonio-New Braunfels MSA)",
