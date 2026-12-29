@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:34:24+00:00",
+  "generated_at": "2026-12-29T17:14:54+00:00",
   "coverage": [
     "austin_metro",
     "san_antonio_metro"
@@ -18,11 +18,11 @@
           "wow": 0.0
         },
         "cooling_degree_days": {
-          "value": 291.0,
+          "value": 39.0,
           "source": "NOAA NCEI Global Summary of the Month",
-          "as_of": "2026-10-01",
-          "vs_baseline": -67.5385,
-          "mom": -404.0
+          "as_of": "2026-11-01",
+          "vs_baseline": -314.7143,
+          "mom": -252.0
         },
         "permit_activity_electrical": {
           "value": 1410.0,
@@ -82,11 +82,11 @@
           "wow": 0.0
         },
         "cooling_degree_days": {
-          "value": 324.0,
+          "value": 46.0,
           "source": "NOAA NCEI Global Summary of the Month",
-          "as_of": "2026-10-01",
-          "vs_baseline": -39.9231,
-          "mom": -365.0
+          "as_of": "2026-11-01",
+          "vs_baseline": -315.0714,
+          "mom": -278.0
         },
         "permit_activity_electrical": {
           "value": 626.0,
@@ -168,6 +168,18 @@
     {
       "rank": 3,
       "area_id": "san_antonio_metro",
+      "metric": "cooling_degree_days",
+      "angle": "reveal",
+      "surprise_score": 0.396,
+      "why": "a modest move against its own history",
+      "figure": "46 cooling degree-days in 2026-11, -86% vs the prior month",
+      "source": "NOAA NCEI Global Summary of the Month",
+      "as_of": "2026-11-01",
+      "suppressed": false
+    },
+    {
+      "rank": 4,
+      "area_id": "san_antonio_metro",
       "metric": "permit_activity_plumbing",
       "angle": "reveal",
       "surprise_score": 0.382,
@@ -178,7 +190,7 @@
       "suppressed": false
     },
     {
-      "rank": 4,
+      "rank": 5,
       "area_id": "san_antonio_metro",
       "metric": "permit_activity_hvac",
       "angle": "reveal",
@@ -190,7 +202,7 @@
       "suppressed": false
     },
     {
-      "rank": 5,
+      "rank": 6,
       "area_id": "san_antonio_metro",
       "metric": "permit_activity_solar",
       "angle": "reveal",
@@ -202,7 +214,19 @@
       "suppressed": false
     },
     {
-      "rank": 6,
+      "rank": 7,
+      "area_id": "austin_metro",
+      "metric": "cooling_degree_days",
+      "angle": "reveal",
+      "surprise_score": 0.352,
+      "why": "a modest move against its own history",
+      "figure": "39 cooling degree-days in 2026-11, -87% vs the prior month",
+      "source": "NOAA NCEI Global Summary of the Month",
+      "as_of": "2026-11-01",
+      "suppressed": false
+    },
+    {
+      "rank": 8,
       "area_id": "san_antonio_metro",
       "metric": "permit_activity_roofing",
       "angle": "reveal",
@@ -214,7 +238,7 @@
       "suppressed": false
     },
     {
-      "rank": 7,
+      "rank": 9,
       "area_id": "austin_metro",
       "metric": "permit_activity_electrical",
       "angle": "reveal",
@@ -226,7 +250,7 @@
       "suppressed": false
     },
     {
-      "rank": 8,
+      "rank": 10,
       "area_id": "austin_metro",
       "metric": "permit_activity_hvac",
       "angle": "reveal",
@@ -238,7 +262,7 @@
       "suppressed": false
     },
     {
-      "rank": 9,
+      "rank": 11,
       "area_id": "austin_metro",
       "metric": "permit_activity_solar",
       "angle": "reveal",
@@ -250,7 +274,7 @@
       "suppressed": false
     },
     {
-      "rank": 10,
+      "rank": 12,
       "area_id": "austin_metro",
       "metric": "permit_activity_roofing",
       "angle": "reveal",
@@ -262,7 +286,7 @@
       "suppressed": false
     },
     {
-      "rank": 11,
+      "rank": 13,
       "area_id": "austin_metro",
       "metric": "permit_activity_plumbing",
       "angle": "reveal",
