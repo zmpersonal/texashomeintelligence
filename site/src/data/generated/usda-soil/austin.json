@@ -3,8 +3,8 @@
   "location": "austin",
   "methodologyVersion": "v1",
   "status": "live",
-  "lastAttemptAt": "2026-12-30T16:59:18.160Z",
-  "lastSuccessAt": "2026-12-30T16:59:18.160Z",
+  "lastAttemptAt": "2026-12-31T17:10:28.288Z",
+  "lastSuccessAt": "2026-12-31T17:10:28.288Z",
   "lastError": null,
   "source": {
     "name": "USDA Soil Data Access",
@@ -44,8 +44,8 @@
       }
     },
     {
-      "observedAt": "2026-12-30T16:59:18.413Z",
-      "ingestedAt": "2026-12-30T16:59:18.413Z",
+      "observedAt": "2026-12-31T17:10:28.580Z",
+      "ingestedAt": "2026-12-31T17:10:28.580Z",
       "key": "2026-12",
       "value": {
         "soilType": "Urban land, 0 to 6 percent slopes"
