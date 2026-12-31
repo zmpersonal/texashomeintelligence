@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:59:52+00:00",
+  "generated_at": "2026-12-31T17:11:09+00:00",
   "coverage": [
     "austin_metro",
     "san_antonio_metro"
@@ -13,8 +13,8 @@
         "drought_stage": {
           "value": 1.0,
           "source": "U.S. Drought Monitor",
-          "as_of": "2026-12-22",
-          "vs_baseline": -1.2429,
+          "as_of": "2026-12-29",
+          "vs_baseline": -1.2254,
           "wow": 0.0
         },
         "cooling_degree_days": {
@@ -77,8 +77,8 @@
         "drought_stage": {
           "value": 1.0,
           "source": "U.S. Drought Monitor",
-          "as_of": "2026-12-22",
-          "vs_baseline": -1.4571,
+          "as_of": "2026-12-29",
+          "vs_baseline": -1.4366,
           "wow": 0.0
         },
         "cooling_degree_days": {
@@ -170,7 +170,7 @@
       "area_id": "san_antonio_metro",
       "metric": "cooling_degree_days",
       "angle": "reveal",
-      "surprise_score": 0.396,
+      "surprise_score": 0.395,
       "why": "a modest move against its own history",
       "figure": "46 cooling degree-days in 2026-11, -86% vs the prior month",
       "source": "NOAA NCEI Global Summary of the Month",
@@ -218,7 +218,7 @@
       "area_id": "austin_metro",
       "metric": "cooling_degree_days",
       "angle": "reveal",
-      "surprise_score": 0.351,
+      "surprise_score": 0.35,
       "why": "a modest move against its own history",
       "figure": "39 cooling degree-days in 2026-11, -87% vs the prior month",
       "source": "NOAA NCEI Global Summary of the Month",
