@@ -3,8 +3,8 @@
   "location": "san-antonio",
   "methodologyVersion": "v1",
   "status": "live",
-  "lastAttemptAt": "2026-12-31T17:10:28.580Z",
-  "lastSuccessAt": "2026-12-31T17:10:28.580Z",
+  "lastAttemptAt": "2027-01-01T17:24:00.022Z",
+  "lastSuccessAt": "2027-01-01T17:24:00.022Z",
   "lastError": null,
   "source": {
     "name": "USDA Soil Data Access",
@@ -42,6 +42,15 @@
       "observedAt": "2026-12-31T17:10:28.781Z",
       "ingestedAt": "2026-12-31T17:10:28.781Z",
       "key": "2026-12",
+      "value": {
+        "soilType": "Branyon clay, 0 to 1 percent slopes",
+        "drainageClass": "Moderately well drained"
+      }
+    },
+    {
+      "observedAt": "2027-01-01T17:24:00.362Z",
+      "ingestedAt": "2027-01-01T17:24:00.362Z",
+      "key": "2027-01",
       "value": {
         "soilType": "Branyon clay, 0 to 1 percent slopes",
         "drainageClass": "Moderately well drained"
